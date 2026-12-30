@@ -1,0 +1,1 @@
+# lootmacro-app
